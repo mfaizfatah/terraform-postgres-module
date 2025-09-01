@@ -4,6 +4,9 @@
 *.auto.tfvars
 *.auto.tfvars.json
 
+# VPS specific configuration (contains real credentials)
+vps-config/
+
 # Terraform state files
 *.tfstate
 *.tfstate.*
