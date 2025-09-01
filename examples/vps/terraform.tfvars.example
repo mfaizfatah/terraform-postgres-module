@@ -1,0 +1,9 @@
+# Copy this file to terraform.tfvars and fill in your actual values
+# DO NOT commit terraform.tfvars to git!
+
+vps_host = "your-vps-ip-or-domain"
+vps_user = "ubuntu"
+vps_private_key = "~/.ssh/id_rsa"  # Path to your private key
+db_name = "appdb"
+username = "appuser"
+password = "your_secure_password_here"  # Change this!

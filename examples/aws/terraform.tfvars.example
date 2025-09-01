@@ -1,0 +1,9 @@
+# Copy this file to terraform.tfvars and fill in your actual values
+# DO NOT commit terraform.tfvars to git!
+
+aws_region = "ap-southeast-1"
+aws_vpc_security_group_ids = ["sg-xxxxxxxxx", "sg-yyyyyyyyy"]
+aws_subnet_ids = ["subnet-xxxxxxxxx", "subnet-yyyyyyyyy"]
+db_name = "appdb"
+username = "appuser"
+password = "your_secure_password_here"  # Change this!

@@ -1,0 +1,8 @@
+# Copy this file to terraform.tfvars and fill in your actual values
+# DO NOT commit terraform.tfvars to git!
+
+gcp_project_id = "your-project-id"
+gcp_region = "asia-southeast2"
+db_name = "appdb"
+username = "appuser"
+password = "your_secure_password_here"  # Change this!
